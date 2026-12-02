@@ -1,0 +1,35 @@
+{
+  "version": "0.0.18",
+  "operation": "prepare worker experiment",
+  "prepared_utc": "2026-12-01T20:28:18.3884414Z",
+  "checkpoint": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_FounderOperatingSystem\\!SPEC\\!SXX MetaThought3\\Checkpoints\\SIDS",
+  "config_source": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_FounderOperatingSystem\\!SPEC\\!SXX MetaThought3\\!TempFiles_DeleteAnytime\\.temp_mt520_direct_meta_20261201\\run-config.json",
+  "executable_source": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Code\\MetaThought_v5.2.0\\MetaThought.exe",
+  "worker_count": 4,
+  "observe": "none",
+  "initial_drones": 6,
+  "unchanged_files": [
+    "question.txt",
+    "intake.md",
+    "queen-intake-role.txt"
+  ],
+  "original_files": [
+    "original-handoff.md",
+    "original-queen-handoff-role.txt"
+  ],
+  "handoff_override_paths": {
+    "handoff": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_FounderOperatingSystem\\!SPEC\\!SXX MetaThought3\\Checkpoints\\SIDS\\handoff.md",
+    "role": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_FounderOperatingSystem\\!SPEC\\!SXX MetaThought3\\Checkpoints\\SIDS\\queen-handoff-role.txt"
+  },
+  "transformation": {
+    "mode": "none",
+    "exact_byte_copy": true,
+    "applies_to": [
+      "handoff.md",
+      "queen-handoff-role.txt"
+    ]
+  },
+  "provider_calls": 0,
+  "copied_prior_databases": false,
+  "copied_prior_logs": false
+}

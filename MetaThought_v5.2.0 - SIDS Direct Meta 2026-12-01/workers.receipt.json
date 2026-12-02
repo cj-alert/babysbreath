@@ -1,0 +1,33 @@
+{
+  "version": "0.0.18",
+  "operation": "workers",
+  "executable": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\MetaThought.exe",
+  "config": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\config.json",
+  "handoff": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\handoff.md",
+  "arguments": [
+    "workers",
+    "-config",
+    "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\config.json",
+    "-dir",
+    "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01",
+    "-handoff",
+    "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\handoff.md",
+    "-confirm"
+  ],
+  "working_directory": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01",
+  "worker_count": 4,
+  "observe": "none",
+  "initial_drones": 6,
+  "started_utc": "2026-12-01T20:38:16.1511194Z",
+  "finished_utc": "2026-12-01T20:59:21.3143870Z",
+  "elapsed_seconds": 1265.1632676,
+  "exit_code": 0,
+  "invocation_error": null,
+  "stdout": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\workers.stdout.txt",
+  "stderr": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\workers.stderr.txt",
+  "results": [
+    "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\worker-result-20261201T205921.272924700.json"
+  ],
+  "state": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\state.db",
+  "debug": "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01\\debug.db"
+}

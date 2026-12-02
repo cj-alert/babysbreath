@@ -1,0 +1,15 @@
+{
+  "operation": "finish",
+  "arguments": [
+    "finish",
+    "-dir",
+    "C:\\Users\\clyde\\OneDrive\\!Projects\\!iQ\\!Code_iQ\\!GIT_MetaThought\\.Experiments\\MetaThought_v5.2.0 - SIDS Direct Meta 2026-12-01",
+    "-request-id",
+    "1"
+  ],
+  "exit_code": 0,
+  "started_utc": "2026-12-01T20:59:30.5716077Z",
+  "finished_utc": "2026-12-01T21:00:51.0367400Z",
+  "stdout": "queen-finish-500-20261201T205930.5716077Z.stdout.json",
+  "stderr": "queen-finish-500-20261201T205930.5716077Z.stderr.txt"
+}
