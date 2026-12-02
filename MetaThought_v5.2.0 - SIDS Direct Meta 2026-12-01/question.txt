@@ -1,0 +1,1 @@
+Find one or more novel, testable hypotheses to solve/cure Sudden Infant Death Syndrome. My scoring criteria is Novelty>=1.0 (not found or suggested in Internet search or academia), Testability_Human_Trials>0.35,  Chance_of_Successfully_Solves_SIDS >0.35
